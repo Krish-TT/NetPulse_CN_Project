@@ -35,7 +35,7 @@ Unlike typical projects that wrap `scapy`, `pyshark`, or third-party speedtest A
 
 ---
 
-## 🌐 Real Internet Speed Testing, Multi-CDN & Parallel Streams
+## Real Internet Speed Testing, Multi-CDN & Parallel Streams
 
 - **Multi-CDN Edge Provider Selection**:
   - **Cloudflare Anycast CDN (Default)**: Tests against 300+ global edge data centers with regional IP and ASN detection.
@@ -91,7 +91,6 @@ http://localhost:8080
 ### Option 2: Standard User Run (Dissection Engine Demonstration)
 If running without `sudo`, the built-in server automatically operates the dissection engine with RFC-compliant synthetic network traffic, letting you test the Speedometer, live graph, Wireshark 3-pane tree, hex dump, and analytics immediately:
 ```bash
-cd /home/adi/Documents/cn_project
 python3 server.py
 ```
 Open in browser:
